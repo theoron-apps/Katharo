@@ -115,7 +115,7 @@ The small stone with a bin at the top right. If you have not opened an app for m
   <img src="assets/developer-en.webp" width="900" alt="The Developer tab: old iOS files, build folders and caches as stones">
 </p>
 
-A separate tab for people who write code: old iOS device support files and build folders of Xcode, package caches (Homebrew, npm, pip and others), editor caches and test browsers. Also old build folders of projects from Xcode, Swift, npm and Rust: they are never ticked for you and go only to the Trash. Each comes with a note on what it takes to get it back and what may not come back.
+A separate tab for people who write code: old iOS device support files and build folders of Xcode, package caches (Homebrew, npm, pip and others), editor caches, test browsers and the cache of the Python that comes with Xcode. Also old build folders of projects from Xcode, Swift, npm and Rust: they are never ticked for you and go only to the Trash. Each comes with a note on what it takes to get it back and what may not come back. Old Homebrew versions are only shown, with the command that removes them.
 
 ## Assistant (optional)
 
@@ -125,8 +125,10 @@ A separate tab for people who write code: old iOS device support files and build
 
 You can add your own key from an AI service and ask questions in plain words. The assistant reads folders and gives advice.
 
-- **Only you delete.** It cannot delete, move or tick anything itself. Ask it to remove something, and Katharo shows what it found: the name, the place and the size. Only your click moves it to the Trash.
-- **What is sent.** Your questions, the names, sizes and dates of folders and files, and also disk space, the macOS version, the date and the app language go to the service your key is from. File contents are sent only if you allow it.
+- **Only you delete.** It cannot delete, move or tick anything itself. Ask it to remove something, and Katharo shows what it found: the name, the place and the size. Only your click moves it to the Trash. If an app is still using it, another button asks that app to quit.
+- **Ask about any file.** Drop a file or a folder on the conversation or on the menu bar icon. File contents stay closed unless you allow them.
+- **Answers you can press.** A folder or a tab named in the answer opens with a click, a row with an arrow opens to show what is inside, and when the assistant asks you something, you can pick a ready answer.
+- **What is sent.** Your questions, the names, sizes and dates of folders and files, and also disk space, the macOS version, the date and the app language go to the service your key is from. This can include whether a file or an app is in use now, and an app’s version. File contents are sent only if you allow it.
 - **What stays closed.** The keychain, Mail and Messages, always. The contents of files that look like they hold passwords or keys are not sent, but not every such file can be recognised.
 - **What it costs.** The service may charge you for your key under its own terms. You can set a monthly limit; it applies to each key separately. Katharo counts by the service’s public prices, so the bill may differ a little; if it does not know a price, it shows tokens instead.
 - **Take the answer with you.** Select words with the mouse and copy them, or copy the whole answer.
@@ -142,16 +144,18 @@ Morning, day, evening and night, by your Mac’s clock and time zone. The shadow
 
 ## Also
 
-- **Menu bar icon.** Off by default. Free space, junk and the Trash at a glance. Nothing is removed from there.
+- **Menu bar icon.** Off by default. One strip shows apps, files, junk and free space, and below it is what grew in a day. Apps and files appear once you have opened **Recent** or **Disk map**. Ask the assistant and read the answer right there. The icon turns orange when space is low and fills up during a cleanup. Drop an app on it to open the Uninstaller. Nothing is removed from the icon itself.
 - **Reminders.** Off by default: turn on the menu bar icon in Settings, then Reminders below it. When space is low or junk piles up, once a week at most.
 - **Leave Alone.** Tell Katharo not to touch something, and it stops suggesting it.
+- **Freed in all.** After a cleanup and in Settings you see how much has been erased since the first one. What is still in the Trash does not count.
+- **NotchIsland.** If you use [NotchIsland](https://github.com/theoron-apps/NotchIsland) 7.6 or later, it shows a cleanup in a drop under the island. Katharo sends it only numbers, no names. You can turn this off in Settings.
 - **Three languages:** English, Russian and Ukrainian.
 - **Updates in one press:** Katharo tells you when a new version is out, installs it and opens again.
 
 ## Careful by design
 
 - Saved passwords and the keychain, browser cookies, Mail and Messages data, the Photos library and iCloud files are off limits.
-- Open apps are skipped. Katharo does not close them for you.
+- What an open app is using is skipped. Katharo asks an app to quit only when you press **Quit It** in the assistant’s answer. Most apps then ask about unsaved work, but some may not. **Force Quit** is a separate press with a warning, and it is never offered for Apple’s apps or virtual machines.
 - Fresh logs, updates and downloads are left alone for a while.
 - Each item is checked again right before it is removed. If it is in use, or your file has changed, it stays.
 - Katharo never asks for an administrator password.
@@ -181,7 +185,11 @@ To check that the download is intact, run `shasum -a 256 ~/Downloads/Katharo-*.d
 
 ## Full Disk Access
 
-To see all the junk, Katharo needs access to the disk. On first launch press **Give Access** and turn Katharo on under **Privacy & Security → Full Disk Access**; macOS will ask to open it again. You can also continue without it: Katharo will see less and will tell you so.
+To see all the junk, Katharo needs access to the disk. On first launch press **Give Access**. System Settings open under **Privacy & Security → Full Disk Access**, and Katharo puts a small pad with its icon next to the list: drag the icon into the list. If Katharo is already there, just turn it on. macOS will ask to open Katharo again.
+
+On macOS 27.3 or later the list no longer accepts dragging, so the pad shows the steps instead: open **Full Disk Access**, press **+**, pick Katharo in Applications and choose full access, not single folders.
+
+You can also continue without it: Katharo will see less and will tell you so.
 
 ## Update
 
