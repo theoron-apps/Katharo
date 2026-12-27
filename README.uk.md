@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/theoron-apps/Katharo?style=for-the-badge&label=%D0%97%D0%B0%D0%B2%D0%B0%D0%BD%D1%82%D0%B0%D0%B6%D0%B8%D1%82%D0%B8&logo=apple&logoColor=white&labelColor=C2542D&color=26262C" alt="Завантажити"></a>
+  <a href="https://theoron.app/api/download/katharo"><img src="https://img.shields.io/github/v/release/theoron-apps/Katharo?style=for-the-badge&label=%D0%97%D0%B0%D0%B2%D0%B0%D0%BD%D1%82%D0%B0%D0%B6%D0%B8%D1%82%D0%B8&logo=apple&logoColor=white&labelColor=C2542D&color=26262C" alt="Завантажити"></a>
   <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/theoron-apps/Katharo?style=flat-square&label=%D0%B2%D0%B5%D1%80%D1%81%D1%96%D1%8F&labelColor=26262C&color=3C3C44" alt="версія"></a>
   <a href="../../releases"><img src="https://img.shields.io/github/downloads/theoron-apps/Katharo/total?style=flat-square&label=%D0%B7%D0%B0%D0%B2%D0%B0%D0%BD%D1%82%D0%B0%D0%B6%D0%B5%D0%BD%D1%8C&labelColor=26262C&color=3C3C44&logo=github&logoColor=white" alt="завантажень"></a>
   <img src="https://img.shields.io/badge/macOS-15%2B-3C3C44?style=flat-square&labelColor=26262C&logo=apple&logoColor=white" alt="macOS 15+">
@@ -167,7 +167,7 @@
 
 ## Встановлення
 
-1. Завантажте `Katharo-v<версія>-<збірка>.dmg` на сторінці [Releases](../../releases/latest).
+1. Завантажте [`Katharo-v<версія>-<збірка>.dmg`](https://theoron.app/api/download/katharo).
 2. Відкрийте файл і перетягніть **Katharo** в теку **«Програми»**.
 
 ### Перший запуск
